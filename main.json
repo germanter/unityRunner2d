@@ -1,0 +1,33 @@
+{
+  "proje_id": 1024,
+  "proje_adi": "Merkezi Veri Yonetimi",
+  "versiyon": 1.2,
+  "aktif_mi": true,
+  "olusturma_tarihi": "2026-06-26T15:15:00Z",
+  "sunucu_bilgileri": {
+    "lokasyon": "Frankfurt",
+    "ip_adresi": "192.168.1.50",
+    "port": 8080,
+    "ssl_aktif": false
+  },
+  "izin verilen_roller": [
+    "admin",
+    "moderator",
+    "developer"
+  ],
+  "kullanicilar": [
+    {
+      "id": 1,
+      "isim": "Ahmet Yılmaz",
+      "eposta": "ahmet@ornek.com",
+      "yetkiler": ["okuma", "yazma"]
+    },
+    {
+      "id": 2,
+      "isim": "Elif Demir",
+      "eposta": "elif@ornek.com",
+      "yetkiler": ["okuma"]
+    }
+  ],
+  "notlar": null
+}
