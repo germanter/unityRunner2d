@@ -18,7 +18,7 @@
   "kullanicilar": [
     {
       "id": 1,
-      "isim": "Ahmet Yılmaz",
+      "isim": "Mehmet Yılmaz",
       "eposta": "ahmet@ornek.com",
       "yetkiler": ["okuma", "yazma"]
     },
